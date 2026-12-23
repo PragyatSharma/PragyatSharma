@@ -1,3 +1,7 @@
+![Pragyat Sharma Banner](Neon%20AI%20Developer%20Portfolio%20Banner.png)
+
+---
+
 # Hey there! 👋 I'm Pragyat Sharma
 
 🎓 B.Tech CSE (AI & DS) Student at Parul University
@@ -58,3 +62,11 @@
 ---
 
 ⭐ *Thanks for visiting my profile!*
+
+---
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=PragyatSharma&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=PragyatSharma&layout=compact&theme=tokyonight)
