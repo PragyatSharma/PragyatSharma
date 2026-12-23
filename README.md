@@ -70,3 +70,9 @@
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=PragyatSharma&show_icons=true&theme=tokyonight)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=PragyatSharma&layout=compact&theme=tokyonight)
+
+---
+
+## 👀 Profile Visitors
+
+![Visitors](https://komarev.com/ghpvc/?username=PragyatSharma&color=blue&style=for-the-badge)
