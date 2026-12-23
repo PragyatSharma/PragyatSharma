@@ -16,7 +16,7 @@
 - ☁️ Exploring Cloud Computing and AWS.
 - 🎯 Focused on building projects and improving my technical skills.
 
-### 🛠️ Skills & Technologies
+
 - ### 🛠️ Skills & Technologies
 
 **Programming Languages**
@@ -36,11 +36,6 @@
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-### 🌐 Connect With Me
-- 💼 [LinkedIn](https://www.linkedin.com/in/pragya­t-sharma-40b898366/)
-- 🐙 [GitHub](https://github.com/PragyatSharma)
-- 📧 [Email](mailto:pragyatsharma131206@gmail.com)
-
 
 ---
 
@@ -76,3 +71,14 @@
 ## 👀 Profile Visitors
 
 ![Visitors](https://komarev.com/ghpvc/?username=PragyatSharma&color=blue&style=for-the-badge)
+
+
+---
+
+## 🤝 Let's Connect!
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/pragya­t-sharma-40b898366/)
+
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/PragyatSharma)
+
+[![Email](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail)](mailto:pragyatsharma131206@gmail.com)
