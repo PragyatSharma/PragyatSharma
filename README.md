@@ -42,7 +42,8 @@
 ### 🏆 Certifications
 
 **Pearson Certiport**
-- HTML & CSS, JavaScript
+- HTML & CSS
+- JavaScript
 
 **IBM**
 - Python
@@ -50,8 +51,7 @@
 
 **Amazon Web Services (AWS)**
 - AWS Cloud Practitioner
-- AWS Academy Graduate – Cloud Foundations (Training Badge)
-- 
+- AWS Academy Graduate – Cloud Foundations (Training Badge) 
 
 
 ---
