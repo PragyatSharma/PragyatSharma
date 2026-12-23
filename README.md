@@ -39,4 +39,23 @@
 
 ---
 
+---
+
+### 🏆 Certifications
+
+**Pearson Certiport**
+- HTML&CSS , JavaScript
+
+**IBM**
+- Python
+- Statistics
+
+**Amazon Web Services (AWS)**
+-AWS Cloud Practitioner
+AWS Academy Graduate - Cloud Foundations - Training Badge
+- 
+
+
+---
+
 ⭐ *Thanks for visiting my profile!*
