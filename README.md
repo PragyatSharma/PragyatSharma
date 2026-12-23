@@ -37,22 +37,21 @@
 - 🐙 [GitHub](https://github.com/PragyatSharma)
 - 📧 [Email](mailto:pragyatsharma131206@gmail.com)
 
----
 
 ---
 
 ### 🏆 Certifications
 
 **Pearson Certiport**
-- HTML&CSS , JavaScript
+- HTML & CSS, JavaScript
 
 **IBM**
 - Python
 - Statistics
 
 **Amazon Web Services (AWS)**
--AWS Cloud Practitioner
-AWS Academy Graduate - Cloud Foundations - Training Badge
+- AWS Cloud Practitioner
+- AWS Academy Graduate – Cloud Foundations (Training Badge)
 - 
 
 
